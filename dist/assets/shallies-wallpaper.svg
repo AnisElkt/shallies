@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f8eaca"/><stop offset="1" stop-color="#c5c3a9"/></linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#afac87"/><stop offset="1" stop-color="#7f8a70"/></linearGradient>
+  <linearGradient id="dune"><stop stop-color="#bcab87"/><stop offset=".62" stop-color="#d8c6a9"/><stop offset="1" stop-color="#c1b79e"/></linearGradient>
+  <linearGradient id="near" x2=".8" y2="1"><stop stop-color="#a79a70"/><stop offset="1" stop-color="#585d41"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1000v640H0z"/>
+ <path fill="#d2c49f" d="M0 245q145 72 303 35t250-2 277-65 170 6v421H0z"/>
+ <path fill="url(#hill)" d="M0 210q106 92 189 112 146 16 269 95t279-40 263-83v346H0z"/>
+ <path fill="url(#dune)" d="M0 465q122 68 258 13t284-47q79 7 172-6 153-17 286-76v291H0z"/>
+ <path fill="url(#near)" d="M0 506q141 39 280 96 114 44 248-48t305-98 167 20v164H0z"/>
+</svg>

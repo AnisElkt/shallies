@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta name="color-scheme" content="only light">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f1">
+  <title>Le visualisateur de projet · Montures en 3D · Shallies</title>
+  <link rel="icon" href="assets/shallies-marque.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="opticiens.css?v=shallies-camille-ia">
+  <script defer src="vendor/three-0.187.0.min.js?v=studio"></script>
+  <script defer src="monture-three.js?v=plateau"></script>
+  <script defer src="monture-modele.js?v=plateau"></script><script defer src="opticiens.js?v=framing-anais-anis"></script>
+</head>
+<body class="studio">
+  <a class="skip" href="#espace">Aller au visualisateur</a>
+  <header class="studio-nav"><div class="studio-wrap"><a class="brand" href="index.html" aria-label="Shallies, accueil"><img src="assets/shallies-marque.svg" width="36" height="36" alt=""><span>Shallies</span></a><span class="divider"></span><span class="nav-title">Visualisateur de projet</span><a class="back" href="index.html">Retour à la vitrine</a></div></header>
+  <main class="studio-wrap" id="espace">
+    <div class="studio-heading"><div><p class="studio-meta">Démonstration interactive</p><h1>Montures en 3D.</h1></div><p>Lina et deux opticiens de son réseau testent la même visionneuse. Faites tourner la monture, essayez un coloris et découvrez comment les trois boutiques se partagent le développement.</p></div>
+    <div class="desk">
+      <section class="view" aria-label="Maquette de la monture">
+        <div class="view-heading"><span class="meta-label">Visualisateur de projet</span><div class="view-title"><h2 id="shop-name">Atelier Ambre</h2><span id="model-state">Maquette 3D</span></div></div>
+        <div class="model-frame">
+          <canvas id="model-three" aria-hidden="true" hidden></canvas>
+          <canvas id="model" tabindex="0" role="img" aria-label="Maquette en relief d’une paire de lunettes. Utilisez les flèches du clavier pour la faire tourner.">Maquette de lunettes en relief.</canvas>
+          <span class="model-finish" aria-hidden="true" hidden></span>
+          <div class="model-controls" role="group" aria-label="Commandes de la monture 3D">
+            <label class="sr" for="model-view">Angle de vue</label>
+            <select id="model-view">
+              <option value="libre">Vue libre</option>
+              <option value="face">Face</option>
+              <option value="profil">Profil</option>
+              <option value="dessus">Dessus</option>
+              <option value="arriere">Arrière</option>
+            </select>
+            <button type="button" id="zoom-out" aria-label="Réduire le zoom">−</button>
+            <button type="button" id="zoom-in" aria-label="Agrandir la monture">+</button>
+            <button type="button" id="motion" aria-pressed="true">Pause</button>
+          </div>
+        </div>
+        <div class="shop-tabs" aria-label="Choisir la boutique"><button data-shop="0" aria-pressed="true"><i></i>Atelier Ambre</button><button data-shop="1" aria-pressed="false"><i></i>Maison Sauge</button><button data-shop="2" aria-pressed="false"><i></i>Studio Cobalt</button></div>
+      </section>
+      <section class="dossier" aria-label="Dossier du projet">
+        <nav class="step-nav" aria-label="Étapes du scénario"><button data-step="idee">Idée</button><button data-step="maquette" aria-current="step">Maquette</button><button data-step="echanges">Échanges</button><button data-step="devis">Devis</button></nav>
+        <div class="step-content" id="step-content"></div>
+      </section>
+    </div>
+    <footer class="studio-foot"><span class="school-signature"><img src="assets/epitech.svg" width="64" height="24" alt=""><span>MSc Epitech</span></span><a href="index.html#simulateur">Explorer la maquette de l’animalerie</a><a href="index.html#soutenir">Soutenir le projet à Epitech</a></footer>
+  </main>
+</body>
+</html>

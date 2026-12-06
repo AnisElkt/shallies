@@ -1,0 +1,21 @@
+SHALLIES
+
+VOIX FÉMININE
+
+Combien d’entreprises bricolent le même tableau Excel, chacune dans son coin ? Et si elles faisaient construire leur outil ensemble ? C’est l’idée de Shallies.
+
+Prenez Camille. Elle tient une animalerie et veut proposer le retrait en magasin. Dans le simulateur, elle décrit son idée. Les agents d’intelligence artificielle en font une première maquette.
+
+Sur son téléphone, elle met deux sachets au panier et choisit son créneau de retrait. Sur ordinateur, elle essaie aussi la boutique. Là, elle voit exactement ce qu’elle veut changer, avant même de lancer le développement.
+
+Autre métier, autre idée. Lina est opticienne. Elle fait tourner une monture en trois dimensions et teste un autre coloris.
+
+VOIX MASCULINE
+
+Deux opticiens de son réseau veulent la même chose. Ils la rejoignent ! Tous les trois testent la maquette. La vue à trois cent soixante degrés, ils la veulent tous. Les coloris ? Chacun choisit les siens.
+
+Avec Shallies, ils valident un cahier des charges commun. Dès qu’ils sont assez nombreux à s’engager, le projet est chiffré. Ils partagent le coût du développement et chacun reçoit un devis pour sa part.
+
+Qui gardera le code ? Qui assurera la maintenance ? Ils se mettent d’accord, puis l’équipe technique prend le relais.
+
+Et vous, à Epitech, vous prendriez quelle place dans l’équipe ? Imaginez la prochaine démo. C’est vous qui la présentez aux trois opticiens ! On se lance ? Votez pour Shallies !

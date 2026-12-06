@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Shallies</title>
+  <script>
+    const accueil = new URL("../", location.href);
+    accueil.search = location.search;
+    accueil.hash = location.hash;
+    location.replace(accueil.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=../"></noscript>
+</head>
+<body><a href="../">Ouvrir la vitrine Shallies</a></body>
+</html>

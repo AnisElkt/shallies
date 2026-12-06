@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+dist/duo.html
+dist/assets/shallies-front.css
+dist/assets/shallies-front.js
