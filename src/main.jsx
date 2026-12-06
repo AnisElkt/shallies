@@ -30,7 +30,7 @@ function Header({ openBrief, wordmark }) {
 function Hero({ openFilm }) {
   return <section className="container-sh hero-layout" aria-labelledby="titre"><div className="hero-text">
     <h1 id="titre">Votre logiciel,<br/><em>à plusieurs.</em></h1>
-    <p>Combien d’entreprises bricolent le même tableau Excel, chacune dans son coin ? Shallies est l’application en ligne où elles se retrouvent pour concevoir leur outil et partager les coûts de développement.</p>
+    <p>Sur Shallies, les entreprises qui ont le même besoin se retrouvent pour concevoir une solution commune, en tester une première maquette et partager les coûts de développement.</p>
     <Button asChild className="action hero-action"><a href="#simulateur">Essayer la démo <ArrowDown/></a></Button>
   </div><button type="button" className="hero-film" data-film onClick={openFilm} aria-label="Voir le film 01:30 · Shallies">
     <img src="assets/atelier-shallies.webp" alt="Deux opticiens examinent ensemble une monture dans leur atelier." width="960" height="720" fetchPriority="high"/>
